@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADFGVX Cipher | InfoSec Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ADFGVX CIPHER</h1>
+        <p>Information Security & Cryptography Project</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#cipher">Encryption Tool</a>
+            <a href="#algorithm">Algorithm</a>
+            <a href="#security">Security Analysis</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Explore the World of Cryptography</h2>
+        <p>Learn, Encrypt and Decrypt Messages Using the ADFGVX Cipher.</p>
+        <a href="#cipher" class="btn">Try Cipher</a>
+    </section>
+
+    <section id="about">
+        <h2>About ADFGVX Cipher</h2>
+        <p>
+            ADFGVX is a classical encryption technique developed by
+            the German Army during World War I in 1918.
+            It combines a Polybius square substitution with
+            columnar transposition to encrypt messages.
+        </p>
+    </section>
+
+    <section id="cipher">
+        <h2>Encryption & Decryption Tool</h2>
+
+        <label>Enter Your Message:</label>
+        <textarea id="message" placeholder="Type your message here..."></textarea>
+
+        <label>Enter Secret Keyword:</label>
+        <input type="text" id="keyword" placeholder="Enter keyword">
+
+        <div class="buttons">
+            <button onclick="encryptMessage()">Encrypt</button>
+            <button onclick="decryptMessage()">Decrypt</button>
+            <button onclick="clearFields()">Clear</button>
+        </div>
+
+        <h3>Result:</h3>
+        <textarea id="result" readonly placeholder="Your result will appear here..."></textarea>
+    </section>
+
+    <section id="algorithm">
+        <h2>How Does It Work?</h2>
+
+        <div class="info-card">
+            <h3>Step 1: Polybius Square</h3>
+            <p>Each character is converted into a pair of letters using a 6×6 grid.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Step 2: Columnar Transposition</h3>
+            <p>The converted letters are rearranged according to a secret keyword.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Step 3: Final Ciphertext</h3>
+            <p>The rearranged letters form the encrypted message.</p>
+        </div>
+    </section>
+
+    <section id="security">
+        <h2>Security Analysis</h2>
+
+        <h3>Limitations</h3>
+        <ul>
+            <li>Vulnerable to cryptanalysis.</li>
+            <li>Not suitable for modern secure communication.</li>
+            <li>Depends on secret keys.</li>
+        </ul>
+
+        <h3>Possible Attacks</h3>
+        <ul>
+            <li>Brute Force Attack</li>
+            <li>Frequency Analysis</li>
+            <li>Known-Plaintext Attack</li>
+            <li>Ciphertext-Only Attack</li>
+        </ul>
+
+        <h3>Countermeasures</h3>
+        <ul>
+            <li>Use unpredictable encryption keys.</li>
+            <li>Avoid predictable plaintext patterns.</li>
+            <li>Use modern encryption algorithms such as AES for real security.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Information Security Project | ADFGVX Cipher</p>
+        <p>Developed for Educational Purposes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
